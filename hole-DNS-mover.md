@@ -1,14 +1,14 @@
-still at the land where deno to breed 
+still at the land where deno breeds 
 
-@whole land the big holes 
+@the whole land the big holes DNS  
 
-# get an expression of deno 
+# get an expression about deno "cloud in a hole" 
 
-start at the idea like to move a whole- server land 
+start at the idea like to move a whole-deno server land 
 
 and start at the hole 1 
 
-to DNS mess -- 
+to DNS mess -- https://letsencrypt.org/ parking bots breeding eggs 
 
 
 
