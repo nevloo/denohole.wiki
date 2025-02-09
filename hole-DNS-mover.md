@@ -17,12 +17,14 @@ from the QR-Code @staff
 member 1 will give a button 
 
 choice 1 
-   to choice ######### denoland 
+   to choose@denoland 
 
 waypoint to waypoint 
 
-
 and a rest to look for "say a coffee" 
+
+but there are no dogs at denoland
+and deno spots his way 
 
 
 
